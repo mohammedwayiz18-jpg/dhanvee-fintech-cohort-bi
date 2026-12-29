@@ -1,0 +1,15 @@
+✔ aggregation uses weighted denominator (2.399824ms)
+✔ empty filters use all rows (0.723715ms)
+✔ combined filters intersect (0.729554ms)
+✔ empty denominators and zero volume (0.086211ms)
+✔ cohorts grouped by chronological date (11.539228ms)
+✔ retention ratios aggregate counts, not percentages (0.461148ms)
+✔ CSV quotes and guards formula injection (0.770086ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 127.785045

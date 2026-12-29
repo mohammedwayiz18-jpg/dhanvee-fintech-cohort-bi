@@ -1,0 +1,30 @@
+test_counts_and_funnel (test_pipeline.PipelineTests.test_counts_and_funnel) ... ok
+test_day13_included (test_pipeline.PipelineTests.test_day13_included) ... ok
+test_duplicate_kyc (test_pipeline.PipelineTests.test_duplicate_kyc) ... ok
+test_duplicate_transaction (test_pipeline.PipelineTests.test_duplicate_transaction) ... ok
+test_duplicate_user (test_pipeline.PipelineTests.test_duplicate_user) ... ok
+test_empty_inputs (test_pipeline.PipelineTests.test_empty_inputs) ... ok
+test_exact_day14_excluded (test_pipeline.PipelineTests.test_exact_day14_excluded) ... ok
+test_exact_maturity_boundary (test_pipeline.PipelineTests.test_exact_maturity_boundary) ... ok
+test_exclusive_cutoff (test_pipeline.PipelineTests.test_exclusive_cutoff) ... ok
+test_export_reconciles_and_is_repeatable (test_pipeline.PipelineTests.test_export_reconciles_and_is_repeatable) ... ok
+test_failed_tx_before_signup (test_pipeline.PipelineTests.test_failed_tx_before_signup) ... ok
+test_invalid_amount (test_pipeline.PipelineTests.test_invalid_amount) ... ok
+test_invalid_date (test_pipeline.PipelineTests.test_invalid_date) ... ok
+test_invalid_header (test_pipeline.PipelineTests.test_invalid_header) ... ok
+test_invalid_status (test_pipeline.PipelineTests.test_invalid_status) ... ok
+test_invalid_window (test_pipeline.PipelineTests.test_invalid_window) ... ok
+test_kyc_before_signup (test_pipeline.PipelineTests.test_kyc_before_signup) ... ok
+test_orphan_transaction (test_pipeline.PipelineTests.test_orphan_transaction) ... ok
+test_recent_signup_excluded_funnel (test_pipeline.PipelineTests.test_recent_signup_excluded_funnel) ... ok
+test_retention_failed_not_active (test_pipeline.PipelineTests.test_retention_failed_not_active) ... ok
+test_retention_maturity (test_pipeline.PipelineTests.test_retention_maturity) ... ok
+test_success_before_kyc (test_pipeline.PipelineTests.test_success_before_kyc) ... ok
+test_success_without_kyc (test_pipeline.PipelineTests.test_success_without_kyc) ... ok
+test_synthetic_generator_repeatable (test_pipeline.PipelineTests.test_synthetic_generator_repeatable) ... ok
+test_zero_activity_user (test_pipeline.PipelineTests.test_zero_activity_user) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.082s
+
+OK

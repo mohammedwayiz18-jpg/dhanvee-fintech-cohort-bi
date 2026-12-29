@@ -1,0 +1,17 @@
+{
+  "start_date": "2026-12-21",
+  "cutoff_date": "2027-03-22",
+  "source": "synthetic demo",
+  "quality_violations": {
+    "kyc_before_signup": 0,
+    "transaction_before_signup": 0,
+    "success_without_prior_kyc": 0,
+    "funnel_invariant": 0,
+    "retention_invariant": 0
+  },
+  "input_rows": {
+    "users": 3200,
+    "kyc": 2368,
+    "transactions": 11759
+  }
+}

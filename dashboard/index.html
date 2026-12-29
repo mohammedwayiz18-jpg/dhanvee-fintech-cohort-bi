@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhanvee | Cohort intelligence</title>
+<meta name="description" content="Reproducible fintech cohort and funnel analytics dashboard">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">D</span><div><strong>Dhanvee</strong><span>COHORT INTELLIGENCE</span></div></div>
+  <div class="sidebar-caption">ANALYSIS</div>
+  <nav aria-label="Dashboard sections">
+  <a href="#overview" class="navlink"><span aria-hidden="true">▦</span> Overview</a>
+  <a href="#funnel" class="navlink"><span aria-hidden="true">▰</span> Conversion funnel</a>
+  <a href="#retention" class="navlink"><span aria-hidden="true">▥</span> Cohort retention</a>
+  <a href="#segments" class="navlink"><span aria-hidden="true">≡</span> Segment performance</a>
+  <a href="#quality" class="navlink"><span aria-hidden="true">✓</span> Data quality</a>
+  </nav>
+  <div class="sidebar-bottom"><span class="dot"></span><strong id="sidebar-source">Demo data</strong><p>SQL + Python analytics pipeline</p><p>Milestone 1 · Bounty #106</p></div>
+</aside>
+<main id="overview">
+  <div class="topline"><span>Analytics / Cohort BI</span><span class="date-label" id="period"></span></div>
+  <header><div><p class="eyebrow">FINTECH ANALYTICS</p><h1>Cohort performance</h1><p class="subtitle">Understand onboarding, activation and repeat transaction behavior.</p></div><button class="button primary" id="export" type="button">Export segment CSV</button></header>
+  <div class="notice" id="source-notice" role="status"></div>
+  <section class="filters" aria-label="Dashboard filters">
+    <label>Signup cohort<select id="cohort"><option value="">All cohorts</option></select></label>
+    <label>Acquisition channel<select id="channel"><option value="">All channels</option></select></label>
+    <label>Product<select id="product"><option value="">All products</option></select></label>
+    <button class="button secondary" id="reset" type="button">Reset filters</button>
+  </section>
+  <div class="section-line"><h2>Performance overview</h2><span id="selection" aria-live="polite"></span></div>
+  <section class="kpi-grid" id="kpis" aria-label="Key performance indicators"></section>
+  <div class="chart-grid" id="funnel">
+    <section class="panel"><div class="panel-header"><div><h2>14-day conversion funnel</h2><p>Fully observed signups only</p></div><span class="pill">Ordered</span></div><div id="funnel-chart"></div><p class="footnote" id="funnel-note"></p></section>
+    <section class="panel"><div class="panel-header"><div><h2>Weekly signup trend</h2><p>Volume by Monday signup cohort</p></div><span class="legend"><i></i> Signups</span></div><div id="trend-chart" class="trend"></div><p class="footnote">The trend is based on all observed signups, including users not yet eligible for the 14-day funnel.</p></section>
+  </div>
+  <section class="panel insight" aria-live="polite"><div class="insight-icon" aria-hidden="true">↗</div><div><h2>Key insight for this selection</h2><p id="insight"></p></div></section>
+  <section class="panel" id="retention"><div class="panel-header"><div><h2>Weekly cohort retention</h2><p>Successful transaction activity by weeks since signup</p></div><div class="heat-legend"><span>0%</span><i></i><i></i><i></i><i></i><span>100%</span></div></div><div class="table-wrap" id="heatmap"></div><p class="footnote">Each cell uses only users with a completed seven-day observation window; “—” indicates no eligible users. Counts appear on focus or hover. Week 0 is the first seven days after signup, not a guaranteed baseline of 100%.</p></section>
+  <section class="panel" id="segments"><div class="panel-header"><div><h2>Acquisition channel performance</h2><p>Compare onboarding efficiency and transaction activity</p></div></div><div class="table-wrap" id="segment-table"></div><p class="footnote">Activation = successful first transaction within 14 days after signup, following KYC. Rates use fully observed signups, not all signups.</p></section>
+  <section class="panel" id="quality"><div class="panel-header"><div><h2>Data quality &amp; methodology</h2><p>Validation at the SQL/Python pipeline boundary</p></div><span id="quality-status" class="pill"></span></div><div class="quality-grid" id="quality-grid"></div><details><summary>Metric definitions &amp; caveats</summary><ul><li>Dates are calendar dates; same-day KYC and first successful transaction satisfy the ordering contract.</li><li>14-day conversion uses days 0–13 and includes only users with the full period observed before the exclusive cutoff.</li><li>Retention means any successful transaction in the eligible week, divided by all eligible signup users.</li><li>Volume is gross successful transaction value in INR, not revenue, profit, or net cash flow.</li><li>Data are aggregated; no user identifiers are distributed by the dashboard. Small groups may be noisy. Do not publish authorized data without an approved review and disclosure policy.</li></ul></details></section>
+  <footer>Built for Bounty #106 · Reproducible cohort analytics · Demo implementation pending official repository and dataset.</footer>
+</main>
+</div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
