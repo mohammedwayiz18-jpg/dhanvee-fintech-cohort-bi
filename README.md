@@ -1,5 +1,13 @@
 # Dhanvee Fintech Cohort | Analytics & Cohort BI Pipeline
+## 🚀 Live Interactive Dashboard
 
+[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-00C853?style=for-the-badge&logo=github)](https://mohammedwayiz18-jpg.github.io/dhanvee-fintech-cohort-bi/)
+
+Explore the interactive fintech analytics dashboard featuring
+customer acquisition, KYC conversion, payment performance,
+cohort retention, and segmented business intelligence.
+
+The demonstration uses synthetic data.
 **Bounty #106 · Cohort 1 · 21 Dec 2026–21 Mar 2027 · Prepared by Gowhar Jahan**
 
 > **DEMO / SYNTHETIC DATA.** The official GitHub repository and dataset are TBD. The included fictional dataset simulates the entire milestone (including future dates); none of the results are actual Dhanvee performance. This is a runnable integration-ready implementation, not an accepted PR or official completed milestone.
